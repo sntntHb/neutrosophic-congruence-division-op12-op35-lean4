@@ -1,5 +1,7 @@
 # FORM-20223: Complete Algorithmic Resolution of Open Problems 12 and 35 in $`n`$-Cyclic Refined Neutrosophic Rings of Integers
 
+[![unsolved-science PR #5024](https://img.shields.io/badge/unsolved--science-PR%20%235024-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5024)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
