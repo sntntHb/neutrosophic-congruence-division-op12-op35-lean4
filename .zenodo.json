@@ -1,0 +1,27 @@
+{
+  "title": "Formal Resolution of Open Problems 12 and 35 (Basheer, Ahmad & Ali, 2022): Division and Linear Congruence Algorithms in n-Cyclic Refined Neutrosophic Rings of Integers",
+  "description": "<p>This work provides a complete algorithmic resolution of Open Problems 12 and 35 (FORM-20223) from A. Alrida Basheer, Katy D. Ahmad, and Rozina Ali, <em>On Some Open Problems About n-Cyclic Refined Neutrosophic Rings And Number Theory</em> (<em>Journal of Neutrosophic and Fuzzy Systems</em> 3(2), 2022, pp. 37–42, DOI 10.54216/jnfs.030204), asking for algorithms for division (Problem 35) and linear congruences (Problem 12) in the <em>n</em>-cyclic refined neutrosophic ring of integers ℤₙ(<em>I</em>) ≅ ℤ × ℤ[<em>C</em>ₙ] for arbitrary <em>n</em> ≥ 1.</p><p>For Open Problem 35, we construct and verify an exact divisibility decision and quotient algorithm (<code>divideZNI</code>) for all <em>a</em>, <em>b</em> ∈ ℤₙ(<em>I</em>) (including zero-divisors), proving soundness, completeness, decidability, and a full affine parametrization of quotients. We also prove a decidable characterization of non-zero-divisors and a canonical Euclidean-style division with remainder algorithm (<code>divRemZNI</code>) for every non-zero-divisor <em>a</em> and arbitrary <em>b</em>, with existence, remainder bounds, divisibility criterion (<em>r</em> = 0 ↔ <em>a</em> ∣ <em>b</em>), and uniqueness. For Open Problem 12, we construct an exact solver (<code>solveLinCongZNI</code>) for arbitrary linear congruences <em>a</em> · <em>x</em> ≡ <em>b</em> (mod <em>m</em>) (allowing zero-divisors) with soundness, completeness, decidability, and affine lattice parametrization, generalized to arbitrary finite simultaneous systems (<code>solveSystemLinCongZNI</code>).</p><p>All 16 headline theorems are machine-checked in <code>Form20223CongruenceDivision.lean</code> (2,833 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, paired with a stdlib-only Python suite (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/neutrosophic-congruence-division-op12-op35-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "neutrosophic rings",
+    "linear congruences",
+    "division algorithm",
+    "commutative algebra",
+    "computational number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/jnfs.030204",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

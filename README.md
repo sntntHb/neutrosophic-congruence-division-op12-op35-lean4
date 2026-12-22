@@ -1,6 +1,6 @@
 # FORM-20223: Complete Algorithmic Resolution of Open Problems 12 and 35 in $`n`$-Cyclic Refined Neutrosophic Rings of Integers
 
-[![unsolved-science PR #5024](https://img.shields.io/badge/unsolved--science-PR%20%235024-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5024)
+[![unsolved-science PR #5024](https://img.shields.io/badge/unsolved--science-PR%20%235024-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5024) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542862.svg)](https://doi.org/10.5281/zenodo.25542862)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -42,3 +42,9 @@ python verify_all.py
 ```
 
 Expected final line: `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542862](https://doi.org/10.5281/zenodo.25542862)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542861](https://doi.org/10.5281/zenodo.25542861)
+- **Zenodo Record:** https://zenodo.org/record/25542862

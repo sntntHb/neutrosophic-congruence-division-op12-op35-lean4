@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Formal Resolution of Open Problems 12 and 35 (Basheer, Ahmad & Ali, 2022): Division and Linear Congruence Algorithms in n-Cyclic Refined Neutrosophic Rings of Integers"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/neutrosophic-congruence-division-op12-op35-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542862"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542862"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542861"
+    description: "Zenodo concept DOI (all versions)"
